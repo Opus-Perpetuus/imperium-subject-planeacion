@@ -1,0 +1,9 @@
+{
+  "feature": "planeacion",
+  "action": "Launch con bun run local del commit 1eb3fa1 contra el núcleo del stack de pruebas (127.0.0.1:3191) en :3215; Doctor (GET /health y /manifest de la app); Drive de las filas de solo lectura del mapa de features/planeacion.md; Cleanup con SIGTERM a dev-local",
+  "result": "Doctor pasa (health ok/ready, technicalId subject-planeacion). subject-planeacion.manifiesto GET /manifest vía app :3215: HTTP 200. Pasa.",
+  "artifacts": [
+    "evidence/planeacion/doctor.json",
+    "evidence/planeacion/manifiesto.json"
+  ]
+}

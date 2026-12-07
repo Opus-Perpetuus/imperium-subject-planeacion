@@ -1,0 +1,136 @@
+{
+  "id": "subject-planeacion.manifiesto",
+  "ruta": "GET /manifest",
+  "esperado": "200, `technicalId: \"subject-planeacion\"` y las cuatro páginas",
+  "muta": "no",
+  "via": "app :3215",
+  "status": 200,
+  "ms": 0,
+  "body": {
+    "id": "SUBJECT-planeacion",
+    "technicalId": "subject-planeacion",
+    "name": "Soporte y planeación",
+    "version": "0.3.10",
+    "image": "ghcr.io/opus-perpetuus/subject-planeacion:0.3.10",
+    "compat": {
+      "nox": ">=0.5.0",
+      "kit": "^0.5.0"
+    },
+    "api": {
+      "basePath": "/",
+      "port": 3000,
+      "healthPath": "/health"
+    },
+    "permissions": [
+      {
+        "id": "subject.planeacion.tickets.read",
+        "label": "Ver Tickets"
+      },
+      {
+        "id": "subject.planeacion.tickets.write",
+        "label": "Editar Tickets"
+      },
+      {
+        "id": "subject.planeacion.planeacion-proyectos.read",
+        "label": "Ver Proyectos"
+      },
+      {
+        "id": "subject.planeacion.planeacion-proyectos.write",
+        "label": "Editar Proyectos"
+      },
+      {
+        "id": "subject.planeacion.planeacion-mis-tareas.read",
+        "label": "Ver Mis tareas"
+      },
+      {
+        "id": "subject.planeacion.planeacion-mis-tareas.write",
+        "label": "Editar Mis tareas"
+      },
+      {
+        "id": "subject.planeacion.planeacion-proyectos-task.read",
+        "label": "Ver Tareas de proyecto"
+      },
+      {
+        "id": "subject.planeacion.planeacion-proyectos-task.write",
+        "label": "Editar Tareas de proyecto"
+      }
+    ],
+    "menu": [
+      {
+        "id": "planeacion.root",
+        "label": "Soporte y planeación",
+        "order": 0,
+        "children": [
+          {
+            "id": "planeacion.tickets",
+            "label": "Tickets",
+            "pageId": "planeacion.tickets",
+            "order": 0,
+            "path": "tickets",
+            "permission": "subject.planeacion.tickets.read",
+            "icon": "document"
+          },
+          {
+            "id": "planeacion.planeacion-proyectos",
+            "label": "Proyectos",
+            "pageId": "planeacion.planeacion-proyectos",
+            "order": 0,
+            "path": "planeacion-proyectos",
+            "permission": "subject.planeacion.planeacion-proyectos.read",
+            "icon": "document"
+          },
+          {
+            "id": "planeacion.planeacion-mis-tareas",
+            "label": "Mis tareas",
+            "pageId": "planeacion.planeacion-mis-tareas",
+            "order": 1,
+            "path": "planeacion-mis-tareas",
+            "permission": "subject.planeacion.planeacion-mis-tareas.read",
+            "icon": "document"
+          },
+          {
+            "id": "planeacion.planeacion-proyectos-task",
+            "label": "Tareas de proyecto",
+            "pageId": "planeacion.planeacion-proyectos-task",
+            "order": 2,
+            "path": "planeacion-proyectos-task",
+            "permission": "subject.planeacion.planeacion-proyectos-task.read",
+            "icon": "document"
+          }
+        ]
+      }
+    ],
+    "pages": [
+      {
+        "id": "planeacion.tickets",
+        "path": "tickets",
+        "permission": "subject.planeacion.tickets.read"
+      },
+      {
+        "id": "planeacion.planeacion-proyectos",
+        "path": "planeacion-proyectos",
+        "permission": "subject.planeacion.planeacion-proyectos.read"
+      },
+      {
+        "id": "planeacion.planeacion-mis-tareas",
+        "path": "planeacion-mis-tareas",
+        "permission": "subject.planeacion.planeacion-mis-tareas.read"
+      },
+      {
+        "id": "planeacion.planeacion-proyectos-task",
+        "path": "planeacion-proyectos-task",
+        "permission": "subject.planeacion.planeacion-proyectos-task.read"
+      }
+    ],
+    "storage": {
+      "domain": "shared-nox-postgres",
+      "files": false
+    },
+    "resources": {
+      "tickets": "tickets",
+      "planeacion-proyectos": "planeacion-proyectos",
+      "planeacion-mis-tareas": "planeacion-mis-tareas",
+      "planeacion-proyectos-task": "planeacion-proyectos-task"
+    }
+  }
+}
