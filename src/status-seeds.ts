@@ -24,20 +24,20 @@ function seed(model_id: string, field_name: string, options: StatusOption[]): St
 
 /** PLANNING — proyectos / tareas / mis-tareas */
 export const PLANNING_STATUS_OPTIONS: StatusOption[] = [
-  { value: "pendiente", label: "Pendiente", color: "#ffc107", icon: "fas fa-hourglass-half" },
-  { value: "en_progreso", label: "En progreso", color: "#0dcaf0", icon: "fas fa-spinner" },
-  { value: "en_revision", label: "En revisión", color: "#6f42c1", icon: "fas fa-eye" },
-  { value: "bloqueado", label: "Bloqueado", color: "#dc3545", icon: "fas fa-ban" },
-  { value: "completado", label: "Completado", color: "#198754", icon: "fas fa-check-circle" },
-  { value: "cancelado", label: "Cancelado", color: "#212529", icon: "fas fa-times-circle" },
+  { value: "pendiente", label: "Pendiente", color: "#ffc107", icon: "hourglass-split" },
+  { value: "en_progreso", label: "En progreso", color: "#0dcaf0", icon: "arrow-repeat" },
+  { value: "en_revision", label: "En revisión", color: "#6f42c1", icon: "eye" },
+  { value: "bloqueado", label: "Bloqueado", color: "#dc3545", icon: "ban" },
+  { value: "completado", label: "Completado", color: "#198754", icon: "check-circle" },
+  { value: "cancelado", label: "Cancelado", color: "#212529", icon: "x-circle" },
 ];
 
 /** tickets */
 export const TICKETS_STATUS_OPTIONS: StatusOption[] = [
-  { value: "open", label: "Abierto", color: "#ffc107", icon: "fas fa-exclamation" },
-  { value: "in_progress", label: "En proceso", color: "#0dcaf0", icon: "fas fa-gears" },
-  { value: "resolved", label: "Resuelto", color: "#198754", icon: "fas fa-check" },
-  { value: "closed", label: "Cerrado", color: "#6c757d", icon: "fas fa-ban" },
+  { value: "open", label: "Abierto", color: "#ffc107", icon: "exclamation-lg" },
+  { value: "in_progress", label: "En proceso", color: "#0dcaf0", icon: "gear-wide-connected" },
+  { value: "resolved", label: "Resuelto", color: "#198754", icon: "check" },
+  { value: "closed", label: "Cerrado", color: "#6c757d", icon: "ban" },
 ];
 
 const S = "subject-planeacion";
